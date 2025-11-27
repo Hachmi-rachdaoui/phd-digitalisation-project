@@ -1,3 +1,4 @@
 First version of my thesis notes.
 First commit
 Added introduction section.
+Added experimental design notes.
